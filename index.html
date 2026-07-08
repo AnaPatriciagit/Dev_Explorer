@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev.Explorer - Explore o Mundo Tech</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Dev<span>.Explorer</span></div>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="paginas/trilhas.html">Trilhas</a></li>
+          <li><a href="paginas/comunidades.html">Comunidades</a></li>
+          <li><a href="paginas/vagas.html">Vagas</a></li>
+          <li><a href="paginas/eventos.html">Eventos</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="sidebar" id="sidebarMenu">
+        <ul class="nav-links-sidebar">
+          <li><a href="#">🏠 Home</a></li>
+          <li><a href="paginas/trilhas.html">🚀 Trilhas</a></li>
+          <li><a href="paginas/comunidades.html">💬 Comunidades</a></li>
+          <li><a href="paginas/vagas.html">💼 Vagas</a></li>
+          <li><a href="paginas/eventos.html">📅 Eventos</a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="conteudo-principal">
+        <main class="container">
+            <header class="hero">
+                <h1>Seja bem-vindo ao <span>Dev.Explorer</span></h1>
+                <p>Um espaço para trocar experiências, mostrar projetos e entender o mundo da programação com dicas reais.</p>
+            </header>
+
+            <section class="about-section">
+                <h2>O que é o projeto?</h2>
+                <p>O Dev.Explorer nasceu para dar aquele empurrãozinho em quem está começando na tecnologia. O objetivo é simplificar o seu caminho reunindo trilhas de estudos gratuitas, comunidades ativas, eventos e as melhores fontes de vagas in um só lugar.</p>
+                <p style="margin-top: 10px;">E o mais legal: o projeto é 100% open source! Qualquer pessoa pode ajudar a construir a plataforma. Se você quiser indicar um curso maneiro ou uma vaga aberta, não precisa mexer em códigos complicados: basta adicionar as informações direto nos nossos arquivos JSON lá no GitHub. Bora fechar a sua primeira contribuição com a gente?</p>
+                <div class="contribuir" style="margin-top: 20px; text-align: center;">
+                    <button class="contribua" style="background: #6c5ce7; color: white; border: none; padding: 10px 20px; font-weight: 600; border-radius: 8px; cursor: pointer;">QUERO CONTRIBUIR</button>
+                </div>
+            </section>
+
+            <section class="tech-stack">
+                <h3>Explore sobre vários temas e tecnologias</h3>
+                <div class="icons">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Criado por Patricia @2026</p>
+        </footer>
+    </div>
+
+    <script src="menu.js"></script>
+</body>
+</html>
