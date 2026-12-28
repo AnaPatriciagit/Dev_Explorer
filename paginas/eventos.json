@@ -27,21 +27,12 @@
     "local": "Rio de Janeiro - RJ"
   },
   {
-    "nome": "JS Experience",
-    "tipo": "cyber",
-    "badgeTexto": "Híbrido",
-    "descricao": "Evento totalmente focado no ecossistema JavaScript, trazendo as maiores novidades sobre React, Node.js, Vue e arquitetura de software.",
-    "imagem": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60",
-    "link": "https://jsexperience.com.br/",
-    "local": "Online & São Paulo"
-  },
-  {
     "nome": "RD Summit",
     "tipo": "presencial",
     "badgeTexto": "Presencial",
     "descricao": "O maior evento de marketing digital, vendas e inovação da América Latina, conhecido por sua estrutura massiva e grandes palestrantes.",
     "imagem": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=500&auto=format&fit=crop&q=60",
-    "link": "https://rdsummit.rdstation.com/",
+    "link": "https://rdsummit.totvs.com/",
     "local": "São Paulo - SP"
   },
   {

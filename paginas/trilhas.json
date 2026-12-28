@@ -78,21 +78,5 @@
     "nome": "Fundação Bradesco",
     "descricao": "Cursos online e gratuitos com certificado, excelentes para aprender modelagem de dados, Java e metodologias.",
     "link": "https://www.ev.org.br/"
-  },
-  {
-    "id": 11,
-    "badgeClasse": "cyber",
-    "badgeTexto": "Cibersegurança",
-    "nome": "SkillsForAll (Cisco)",
-    "descricao": "Trilhas de aprendizado gratuitas criadas pela Cisco focadas em introdução à defesa cibernética e segurança digital.",
-    "link": "https://skillsforall.com/"
-  },
-  {
-    "id": 12,
-    "badgeClasse": "logic",
-    "badgeTexto": "Lógica & Base",
-    "nome": "FIAP ON (Shift)",
-    "descricao": "Cursos abertos e gratuitos de curta duração cobrindo fundamentos de Linux, Python, SQL e lógica de negócios.",
-    "link": "https://on.fiap.com.br/courses/free/"
   }
 ]

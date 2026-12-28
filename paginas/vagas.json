@@ -13,7 +13,7 @@
     "empresa": "Turing",
     "modelo": "100% Remoto",
     "tecnologias": ["Carreira", "Devs", "Internacional"],
-    "link_vaga": "https://www.turing.com/pt"
+    "link_vaga": "https://work.turing.com/jobs"
   },
   {
     "id": 3,
@@ -22,14 +22,6 @@
     "modelo": "Remoto/Presencial",
     "tecnologias": ["Foco em Devs", "Junior", "Filtros"],
     "link_vaga": "https://programathor.com.br/"
-  },
-  {
-    "id": 4,
-    "cargo": "Ecossistema de Startups",
-    "empresa": "Involves Stage / Distrito",
-    "modelo": "Variado",
-    "tecnologias": ["Networking", "Startups", "Inovação"],
-    "link_vaga": "https://distrito.me/"
   },
   {
     "id": 5,

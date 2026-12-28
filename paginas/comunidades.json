@@ -31,13 +31,13 @@
   },
   {
     "id": 4,
-    "nome": "Mulheres Tech",
-    "plataforma": "Slack & Meetup",
+    "nome": "{reprograma}",
+    "plataforma": "Site",
     "emoji": "👩‍💻",
     "badgeTexto": "Inclusão",
     "badgeClasse": "ia",
-    "descricao": "Espaço seguro e focado no fortalecimento, apoio mútuo e inserção de mulheres no mercado de tecnologia brasileiro.",
-    "link": "https://www.mulherestech.com.br"
+    "descricao": "Ensina programação para mulheres e adolescentes em situação de vulnerabilidade social.",
+    "link": "https://reprograma.com.br/"
   },
   {
     "id": 5,
@@ -56,6 +56,7 @@
     "plataforma": "Site",
     "emoji": "✊🏿",
     "badgeTexto": "Estudos",
+    "badgeClasse": "cloud",
     "descricao": "Uma iniciativa incrível que visa incluir e empoderar pessoas negras na área de tecnologia através de cursos, palestras e uma comunidade acolhedora.",
     "link": "https://afropython.org/",
     "textoBotao": "Acessar AfroPython"
