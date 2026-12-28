@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "cargo": "Plataforma de Vagas Tech",
+    "empresa": "Gupy Tech",
+    "modelo": "Remoto/Híbrido",
+    "tecnologias": ["Filtros", "Acompanhamento", "LinkedIn"],
+    "link_vaga": "https://portal.gupy.io/"
+  },
+  {
+    "id": 2,
+    "cargo": "Vagas Remotas e Internacionais",
+    "empresa": "Turing",
+    "modelo": "100% Remoto",
+    "tecnologias": ["Carreira", "Devs", "Internacional"],
+    "link_vaga": "https://work.turing.com/jobs"
+  },
+  {
+    "id": 3,
+    "cargo": "Vagas em Startups",
+    "empresa": "Programathor",
+    "modelo": "Remoto/Presencial",
+    "tecnologias": ["Foco em Devs", "Junior", "Filtros"],
+    "link_vaga": "https://programathor.com.br/"
+  },
+  {
+    "id": 5,
+    "cargo": "Comunidades do Discord e Slack",
+    "empresa": "Canais da Comunidade (Fóruns)",
+    "modelo": "Networking",
+    "tecnologias": ["Indicações", "Chat", "Direto com Devs"],
+    "link_vaga": "https://github.com/frontendbr/vagas"
+  },
+  {
+    "id": 6,
+    "cargo": "Vagas Open Source e Projetos",
+    "empresa": "GitHub Vagas (Repositórios)",
+    "modelo": "Remoto",
+    "tecnologias": ["Issues", "Git", "Frontend-BR"],
+    "link_vaga": "https://github.com/backend-br/vagas"
+  },
+  {
+    "id": 7,
+    "cargo": "Plataforma de Recrutamento",
+    "empresa": "GeekHunter",
+    "modelo": "Remoto/Híbrido",
+    "tecnologias": ["Perfil Atraente", "Testes Práticos", "Tech"],
+    "link_vaga": "https://www.geekhunter.com.br/"
+  },
+  {
+    "id": 8,
+    "cargo": "Trabalho Freelancer e Projetos",
+    "empresa": "Workana / 99Freelas",
+    "modelo": "100% Remoto",
+    "tecnologias": ["Portfólio", "Propostas", "Prática"],
+    "link_vaga": "https://www.workana.com/"
+  },
+  {
+    "id": 9,
+    "cargo": "Busca Ativa e Conteúdo",
+    "empresa": "LinkedIn Jobs",
+    "modelo": "Variado",
+    "tecnologias": ["Alertas de Vaga", "Conexões", "Recrutadores"],
+    "link_vaga": "https://www.linkedin.com/jobs/"
+  }
+]

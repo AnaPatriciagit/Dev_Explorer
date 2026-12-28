@@ -1,0 +1,104 @@
+[
+  {
+    "nome": "Engenharia de Software Moderna",
+    "badgeTexto": "Fundamentos",
+    "descricao": "Livro do professor Marco Tulio Valente, da UFMG: processos, requisitos, projeto, arquitetura e testes. A versão em HTML é gratuita.",
+    "link": "https://engsoftmoderna.info/"
+  },
+  {
+    "nome": "Pro Git",
+    "badgeTexto": "Versionamento",
+    "descricao": "O livro oficial do Git em português, do primeiro commit ao trabalho com branches.",
+    "link": "https://git-scm.com/book/pt-br/v2"
+  },
+  {
+    "nome": "Fluxo do GitHub",
+    "badgeTexto": "Versionamento",
+    "descricao": "Como um time trabalha com branch, commit, pull request e revisão.",
+    "link": "https://docs.github.com/pt/get-started/using-github/github-flow"
+  },
+  {
+    "nome": "Commits Convencionais",
+    "badgeTexto": "Versionamento",
+    "descricao": "Um padrão simples para mensagens de commit que qualquer pessoa do time entende.",
+    "link": "https://www.conventionalcommits.org/pt-br/v1.0.0/"
+  },
+  {
+    "nome": "Versionamento Semântico",
+    "badgeTexto": "Versionamento",
+    "descricao": "O que significa cada número de uma versão como 2.4.1 e quando mudar cada um.",
+    "link": "https://semver.org/lang/pt-BR/"
+  },
+  {
+    "nome": "Manifesto Ágil",
+    "badgeTexto": "Processo",
+    "descricao": "Os valores e princípios por trás dos métodos ágeis, em uma página.",
+    "link": "https://agilemanifesto.org/iso/ptbr/manifesto.html"
+  },
+  {
+    "nome": "Guia do Scrum",
+    "badgeTexto": "Processo",
+    "descricao": "O guia oficial, curto e gratuito. Escolha \"Portuguese Brazilian\" na lista de traduções.",
+    "link": "https://scrumguides.org/download.html"
+  },
+  {
+    "nome": "Código Limpo em JavaScript",
+    "badgeTexto": "Código",
+    "descricao": "Os conceitos de Código Limpo com exemplos do que evitar e do que fazer, em português.",
+    "link": "https://github.com/felipe-augusto/clean-code-javascript"
+  },
+  {
+    "nome": "Padrões de Projeto",
+    "badgeTexto": "Código",
+    "descricao": "Soluções conhecidas para problemas comuns de código, explicadas com desenhos e em português.",
+    "link": "https://refactoring.guru/pt-br/design-patterns"
+  },
+  {
+    "nome": "Revisão de código no Google",
+    "badgeTexto": "Código",
+    "descricao": "Como o Google orienta quem revisa e quem envia uma mudança. Em inglês.",
+    "link": "https://google.github.io/eng-practices/"
+  },
+  {
+    "nome": "A Pirâmide de Testes na Prática",
+    "badgeTexto": "Testes",
+    "descricao": "Que tipos de teste escrever e em que quantidade, com um projeto de exemplo. Em inglês.",
+    "link": "https://martinfowler.com/articles/practical-test-pyramid.html"
+  },
+  {
+    "nome": "Os Doze Fatores",
+    "badgeTexto": "Arquitetura",
+    "descricao": "Doze práticas para construir aplicações web fáceis de publicar e de manter, em português.",
+    "link": "https://12factor.net/pt_br/"
+  },
+  {
+    "nome": "Modelo C4",
+    "badgeTexto": "Arquitetura",
+    "descricao": "Como desenhar a arquitetura de um sistema em quatro níveis de detalhe. Em inglês.",
+    "link": "https://c4model.com/"
+  },
+  {
+    "nome": "System Design Primer",
+    "badgeTexto": "Arquitetura",
+    "descricao": "Como sistemas grandes são projetados, com exercícios de entrevista. Em inglês.",
+    "link": "https://github.com/donnemartin/system-design-primer"
+  },
+  {
+    "nome": "OWASP Top 10",
+    "badgeTexto": "Segurança",
+    "descricao": "Os riscos de segurança mais críticos em aplicações web, com a edição de 2025. Em inglês.",
+    "link": "https://owasp.org/projects/top-ten"
+  },
+  {
+    "nome": "Livros de SRE do Google",
+    "badgeTexto": "Operação",
+    "descricao": "Como manter sistemas no ar com confiança. Dá para ler online de graça, em inglês.",
+    "link": "https://sre.google/books/"
+  },
+  {
+    "nome": "Technology Radar",
+    "badgeTexto": "Mercado",
+    "descricao": "Quais ferramentas e técnicas a Thoughtworks recomenda adotar, testar ou evitar, em português.",
+    "link": "https://www.thoughtworks.com/pt-br/radar"
+  }
+]

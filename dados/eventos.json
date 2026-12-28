@@ -1,0 +1,75 @@
+[
+  {
+    "nome": "Campus Party Brasil",
+    "tipo": "presencial",
+    "badgeTexto": "Presencial",
+    "descricao": "O maior festival de tecnologia, inovação e cultura geek do país, repleto de palestras, hackathons e networking.",
+    "imagem": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop&q=60",
+    "link": "https://brasil.campus-party.org/",
+    "local": "São Paulo - SP"
+  },
+  {
+    "nome": "TDC (The DevConf)",
+    "tipo": "cyber",
+    "badgeTexto": "Híbrido",
+    "descricao": "Uma das maiores conferências de desenvolvedores do Brasil, dividida em trilhas especializadas para todos os níveis.",
+    "imagem": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=500&auto=format&fit=crop&q=60",
+    "link": "https://thedevconf.com/",
+    "local": "Online & São Paulo"
+  },
+  {
+    "nome": "Web Summit Rio",
+    "tipo": "presencial",
+    "badgeTexto": "Presencial",
+    "descricao": "A versão sul-americana de um dos maiores eventos de tecnologia do mundo, reunindo CEOs, startups e investidores globais.",
+    "imagem": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=500&auto=format&fit=crop&q=60",
+    "link": "https://rio.websummit.com/",
+    "local": "Rio de Janeiro - RJ"
+  },
+  {
+    "nome": "RD Summit",
+    "tipo": "presencial",
+    "badgeTexto": "Presencial",
+    "descricao": "O maior evento de marketing digital, vendas e inovação da América Latina, conhecido por sua estrutura massiva e grandes palestrantes.",
+    "imagem": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=500&auto=format&fit=crop&q=60",
+    "link": "https://rdsummit.totvs.com/",
+    "local": "São Paulo - SP"
+  },
+  {
+    "nome": "Python Brasil",
+    "tipo": "presencial",
+    "badgeTexto": "Presencial",
+    "descricao": "A maior conferência sobre a linguagem Python da América Latina, organizada pela comunidade para discutir desenvolvimento, dados e IA.",
+    "imagem": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500&auto=format&fit=crop&q=60",
+    "link": "https://python.org.br/",
+    "local": "Cidade Sede Itinerante (Muda a cada ano)"
+  },
+  {
+    "nome": "AWS Summit São Paulo",
+    "tipo": "presencial",
+    "badgeTexto": "Presencial",
+    "descricao": "Evento gratuito da Amazon Web Services focado em computação em nuvem, inteligência artificial e soluções de infraestrutura tecnológica.",
+    "imagem": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop&q=60",
+    "link": "https://aws.amazon.com/pt/summits/sao-paulo/",
+    "local": "São Paulo - SP"
+  },
+  {
+    "nome": "Mind the Product",
+    "tipo": "cyber",
+    "badgeTexto": "Híbrido",
+    "descricao": "Uma das conferências mais importantes do mundo para profissionais de Produto (Product Managers, UX/UI e Product Owners).",
+    "imagem": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&auto=format&fit=crop&q=60",
+    "link": "https://www.mindtheproduct.com/",
+    "local": "Online / Global"
+  },
+
+  {
+    "nome": "FEBRABAN TECH",
+    "tipo": "presencial",
+    "badgeTexto": "Presencial",
+    "descricao": "O principal evento de tecnologia e inovação do setor financeiro, discutindo IA generativa, open finance, segurança digital e o futuro dos meios de pagamento.",
+    "imagem": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=500&auto=format&fit=crop&q=60",
+    "link": "https://www.febrabantech.com.br/",
+    "local": "São Paulo - SP"
+  }
+]

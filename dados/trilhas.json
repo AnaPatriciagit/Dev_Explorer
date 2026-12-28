@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "badgeClasse": "cyber",
+    "badgeTexto": "Cibersegurança",
+    "nome": "Hackers do Bem",
+    "descricao": "Formação nacional gratuita que vai do zero até o nível de especialista em segurança de dados.",
+    "link": "https://hackersdobem.org.br/"
+  },
+  {
+    "id": 2,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "Oracle Next Education",
+    "descricao": "Programa de educação gratuita em parceria com a Alura, focado em Front-end e Java.",
+    "link": "https://www.oracle.com/br/education/oracle-next-education/"
+  },
+  {
+    "id": 3,
+    "badgeClasse": "ia",
+    "badgeTexto": "Inteligência Artificial",
+    "nome": "Samsung Ocean",
+    "descricao": "Cursos práticos sobre IA Generativa, IoT e Python com certificação gratuita.",
+    "link": "https://www.oceanbrasil.com"
+  },
+  {
+    "id": 4,
+    "badgeClasse": "cloud",
+    "badgeTexto": "Cloud & Infra",
+    "nome": "AWS Educate",
+    "descricao": "Aprenda os fundamentos da computação em nuvem diretamente com a Amazon.",
+    "link": "https://aws.amazon.com/pt/education/awseducate/"
+  },
+  {
+    "id": 5,
+    "badgeClasse": "logic",
+    "badgeTexto": "Lógica & Base",
+    "nome": "Curso em Vídeo",
+    "descricao": "A melhor base de lógica, HTML, CSS e JS para quem nunca programou na vida.",
+    "link": "https://www.cursoemvideo.com/"
+  },
+  {
+    "id": 6,
+    "badgeClasse": "networking",
+    "badgeTexto": "Redes",
+    "nome": "Cisco Academy",
+    "descricao": "Fundamentos de redes e internet, essencial para entender como tudo se conecta.",
+    "link": "https://www.netacad.com/pt-br"
+  },
+  {
+    "id": 7,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "FreeCodeCamp",
+    "descricao": "Uma das maiores plataformas globais interativas e gratuitas para aprender Front-end, Back-end e Python.",
+    "link": "https://www.freecodecamp.org/portuguese/"
+  },
+  {
+    "id": 8,
+    "badgeClasse": "cloud",
+    "badgeTexto": "Cloud & Infra",
+    "nome": "Google Cloud Skills Boost",
+    "descricao": "Treinamentos oficiais gratuitos do Google para aprender os conceitos fundamentais de nuvem e infraestrutura.",
+    "link": "https://cloud.google.com/training"
+  },
+  {
+    "id": 9,
+    "badgeClasse": "ia",
+    "badgeTexto": "Inteligência Artificial",
+    "nome": "Kaggle Learn",
+    "descricao": "Cursos práticos e rápidos focados em Ciência de Dados, Machine Learning e manipulação de dados com Python.",
+    "link": "https://www.kaggle.com/learn"
+  },
+  {
+    "id": 10,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "Fundação Bradesco",
+    "descricao": "Cursos online e gratuitos com certificado, excelentes para aprender modelagem de dados, Java e metodologias.",
+    "link": "https://www.ev.org.br/"
+  },
+  {
+    "id": 11,
+    "badgeClasse": "logic",
+    "badgeTexto": "Lógica & Base",
+    "nome": "Introdução à Computação com Python (USP)",
+    "descricao": "Curso da USP na Coursera, em português, para quem nunca programou. A inscrição é gratuita.",
+    "link": "https://www.coursera.org/learn/ciencia-computacao-python-conceitos"
+  },
+  {
+    "id": 12,
+    "badgeClasse": "logic",
+    "badgeTexto": "Lógica & Base",
+    "nome": "CS50x (Harvard)",
+    "descricao": "A introdução à computação de Harvard, com onze semanas de aulas e exercícios. Gratuito e em inglês.",
+    "link": "https://cs50.harvard.edu/x/"
+  },
+  {
+    "id": 13,
+    "badgeClasse": "logic",
+    "badgeTexto": "Prática",
+    "nome": "Exercism",
+    "descricao": "Exercícios em mais de 50 linguagens, com mentoria de pessoas voluntárias. 100% gratuito e em inglês.",
+    "link": "https://exercism.org/"
+  },
+  {
+    "id": 14,
+    "badgeClasse": "logic",
+    "badgeTexto": "Prática",
+    "nome": "Neps Academy",
+    "descricao": "Curso completo de introdução à programação e mais de 2.000 exercícios no plano gratuito.",
+    "link": "https://neps.academy/"
+  },
+  {
+    "id": 15,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "Full Stack Open",
+    "descricao": "React, Node.js e testes, pela Universidade de Helsinque. Gratuito com certificado; as partes 0 a 5 estão em português.",
+    "link": "https://fullstackopen.com/ptbr/"
+  },
+  {
+    "id": 16,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "The Odin Project",
+    "descricao": "Currículo completo de desenvolvimento web baseado em projetos, mantido por uma comunidade open source. Em inglês.",
+    "link": "https://www.theodinproject.com/"
+  },
+  {
+    "id": 17,
+    "badgeClasse": "dev",
+    "badgeTexto": "Python",
+    "nome": "Pense em Python",
+    "descricao": "Livro que ensina a pensar como cientista da computação, aberto e traduzido para o português.",
+    "link": "https://penseallen.github.io/PensePython2e/"
+  },
+  {
+    "id": 18,
+    "badgeClasse": "dev",
+    "badgeTexto": "Banco de dados",
+    "nome": "MySQL (Curso em Vídeo)",
+    "descricao": "Do primeiro CREATE TABLE às consultas com SQL, em 40 horas de aula gratuita.",
+    "link": "https://www.cursoemvideo.com/curso/mysql/"
+  },
+  {
+    "id": 19,
+    "badgeClasse": "dev",
+    "badgeTexto": "Java",
+    "nome": "Java Básico (Curso em Vídeo)",
+    "descricao": "Instalação, sintaxe, vetores e métodos para começar em Java do zero, em 40 horas.",
+    "link": "https://www.cursoemvideo.com/curso/java-basico/"
+  },
+  {
+    "id": 20,
+    "badgeClasse": "dev",
+    "badgeTexto": "C#",
+    "nome": "Tour do C# (Microsoft Learn)",
+    "descricao": "A porta de entrada oficial da linguagem, em português, para quem começa e para quem vem de outra.",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/tour-of-csharp/"
+  },
+  {
+    "id": 21,
+    "badgeClasse": "dev",
+    "badgeTexto": "Go",
+    "nome": "Aprenda Go com Testes",
+    "descricao": "Ensina Go e desenvolvimento guiado por testes ao mesmo tempo, em português.",
+    "link": "https://larien.gitbook.io/aprenda-go-com-testes"
+  },
+  {
+    "id": 22,
+    "badgeClasse": "dev",
+    "badgeTexto": "Rust",
+    "nome": "A Linguagem de Programação Rust",
+    "descricao": "O livro oficial do Rust, traduzido pela comunidade brasileira. Alguns capítulos ainda estão em inglês.",
+    "link": "https://rust-br.github.io/rust-book-pt-br/"
+  },
+  {
+    "id": 23,
+    "badgeClasse": "dev",
+    "badgeTexto": "React",
+    "nome": "Documentação do React",
+    "descricao": "O guia oficial em português, com exemplos que você edita na própria página.",
+    "link": "https://pt-br.react.dev/learn"
+  },
+  {
+    "id": 24,
+    "badgeClasse": "dev",
+    "badgeTexto": "TypeScript",
+    "nome": "Documentação do TypeScript",
+    "descricao": "O ponto de partida oficial para quem já sabe JavaScript.",
+    "link": "https://www.typescriptlang.org/pt/docs/"
+  }
+]

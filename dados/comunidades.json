@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "nome": "Devs do Futuro",
+    "plataforma": "Discord",
+    "icone": "Rocket",
+    "badgeTexto": "Iniciantes",
+    "badgeClasse": "dev",
+    "descricao": "Grupo focado em tirar dúvidas, compartilhar estudos e ajudar quem está começando do zero na área de tecnologia.",
+    "link": "https://discord.gg/exemplo-devs-futuro"
+  },
+  {
+    "id": 2,
+    "nome": "Frontend-BR",
+    "plataforma": "GitHub & Discord",
+    "icone": "Palette",
+    "badgeTexto": "UI/UX & Web",
+    "badgeClasse": "logic",
+    "descricao": "Uma das maiores comunidades de front-end do país. Excelente para networking, fóruns de discussão e dicas de carreira.",
+    "link": "https://github.com/frontendbr"
+  },
+  {
+    "id": 3,
+    "nome": "Hackers do Bem",
+    "plataforma": "Site & Comunidade",
+    "icone": "ShieldCheck",
+    "badgeTexto": "Cibersegurança",
+    "badgeClasse": "cyber",
+    "descricao": "Comunidade e programa focado em formar profissionais e conectar entusiastas da área de segurança da informação.",
+    "link": "https://hackersdobem.org.br/"
+  },
+  {
+    "id": 4,
+    "nome": "{reprograma}",
+    "plataforma": "Site",
+    "icone": "Laptop",
+    "badgeTexto": "Inclusão",
+    "badgeClasse": "ia",
+    "descricao": "Ensina programação para mulheres e adolescentes em situação de vulnerabilidade social.",
+    "link": "https://reprograma.com.br/"
+  },
+  {
+    "id": 5,
+    "nome": "He4rt Developers",
+    "plataforma": "Discord",
+    "icone": "Heart",
+    "badgeTexto": "Estudos",
+    "badgeClasse": "cloud",
+    "descricao": "Comunidade acolhedora feita de desenvolvedores para desenvolvedores, focada em guiar estudantes com desafios práticos.",
+    "link": "https://heartdevs.com"
+  },
+
+  {
+    "id": 6,
+    "nome": "AfroPython",
+    "plataforma": "Site",
+    "icone": "HandFist",
+    "badgeTexto": "Estudos",
+    "badgeClasse": "cloud",
+    "descricao": "Uma iniciativa incrível que visa incluir e empoderar pessoas negras na área de tecnologia através de cursos, palestras e uma comunidade acolhedora.",
+    "link": "https://afropython.org/",
+    "textoBotao": "Acessar AfroPython"
+  }
+]
