@@ -16,10 +16,17 @@ export const projeto = z.object({
   rota: texto,
 });
 
+const video = z.object({
+  titulo: texto,
+  canal: texto,
+  link: z.string().regex(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}&list=PL[\w-]{10,}(&|$)/, 'Abra a primeira aula pela playlist, no YouTube, e copie o endereço inteiro.'),
+});
+
 const etapa = z.object({
   nome: texto,
   porque: texto,
   estude: z.array(z.object({ titulo: texto, fonte: texto, link })).min(1),
+  assista: video.optional(),
   construa: texto,
   pronto: z.array(texto).min(1),
 });
@@ -44,3 +51,4 @@ export function montarRotas(bruto: unknown) {
 export type Projeto = z.infer<typeof projeto>;
 export type Rota = ReturnType<typeof montarRotas>[number];
 export type Etapa = Rota['etapas'][number];
+export type Video = z.infer<typeof video>;

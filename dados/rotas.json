@@ -6,6 +6,7 @@
       "estude": [
         { "titulo": "Algoritmos e Lógica de Programação", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/curso-de-algoritmo/" }
       ],
+      "assista": { "titulo": "Algoritmos e Lógica de Programação", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=8mei6uVttho&list=PLHz_AreHm4dmSj0MHol_aoNYCSGFqvfXV" },
       "construa": "Um jogo de adivinhação: o programa sorteia um número e responde se o palpite foi alto ou baixo.",
       "pronto": ["Escrevo uma repetição com condição sem copiar de ninguém", "Explico em voz alta o que cada linha faz"]
     },
@@ -16,6 +17,7 @@
         { "titulo": "Git e GitHub", "fonte": "Curso em Vídeo, 20 horas", "link": "https://www.cursoemvideo.com/curso/curso-de-git-e-github/" },
         { "titulo": "Olá, Mundo", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/get-started/start-your-journey/hello-world" }
       ],
+      "assista": { "titulo": "Git e GitHub", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=xEKo29OWILE&list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA" },
       "construa": "Um repositório \"caderno de estudos\", com um README que conta o que você está aprendendo.",
       "pronto": ["Fiz commit, criei uma branch e juntei com a principal", "Meu README explica o projeto para quem nunca viu"]
     },
@@ -26,6 +28,7 @@
         { "titulo": "HTML5 e CSS3, módulo 1", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/html5-css3-modulo1/" },
         { "titulo": "Introdução ao HTML", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content" }
       ],
+      "assista": { "titulo": "HTML5 e CSS3, módulo 1", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=Ejkb_YpuHWs&list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n" },
       "construa": "A página de uma receita da sua família, com foto, ingredientes e modo de preparo.",
       "pronto": ["Consigo navegar pela página usando só a tecla Tab", "Toda imagem tem um texto alternativo que descreve a foto"]
     },
@@ -36,6 +39,7 @@
         { "titulo": "Primeiros passos com CSS", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Styling_basics" },
         { "titulo": "Design responsivo para a web", "fonte": "freeCodeCamp", "link": "https://www.freecodecamp.org/portuguese/learn/2022/responsive-web-design/" }
       ],
+      "assista": { "titulo": "HTML5 e CSS3, módulo 2", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=vPNIAJ9B4hg&list=PLHz_AreHm4dlUpEXkY1AyVLQGcpSgVF8s" },
       "construa": "A mesma receita, agora bonita no celular e no computador.",
       "pronto": ["A página funciona em 360 px de largura sem rolar para o lado", "Resolvi os conflitos de estilo sem usar !important"]
     },
@@ -46,6 +50,7 @@
         { "titulo": "JavaScript", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/javascript/" },
         { "titulo": "Primeiros passos com JavaScript", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting" }
       ],
+      "assista": { "titulo": "JavaScript para iniciantes", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=Ptbk2af68e8&list=PLHz_AreHm4dlsK3Nr9GVvXCbpQyHQl1o1" },
       "construa": "Uma lista de compras que continua lá depois que você fecha o navegador.",
       "pronto": ["Leio um arquivo JSON com fetch e mostro os itens na tela", "Quando a busca falha, a pessoa vê um aviso, não uma tela vazia"]
     },
@@ -65,6 +70,7 @@
         { "titulo": "Python 3, mundo 1", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/python-3-mundo-1/" },
         { "titulo": "O tutorial do Python", "fonte": "Documentação oficial", "link": "https://docs.python.org/pt-br/3/tutorial/" }
       ],
+      "assista": { "titulo": "Python 3, mundo 1", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=S9uPNppGsGo&list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6" },
       "construa": "Um programa que lê suas despesas do mês e mostra em que você mais gastou.",
       "pronto": ["Uso lista, dicionário e função no mesmo programa", "Leio um arquivo CSV sem copiar o código"]
     },
@@ -75,6 +81,7 @@
         { "titulo": "Pandas", "fonte": "Kaggle Learn, em inglês", "link": "https://www.kaggle.com/learn/pandas" },
         { "titulo": "Dados Abertos de Fortaleza", "fonte": "Prefeitura, para praticar", "link": "https://dados.fortaleza.ce.gov.br/" }
       ],
+      "assista": { "titulo": "Manipulação de dados com Pandas", "canal": "xavecoding", "link": "https://www.youtube.com/watch?v=hD0uJln4S2Y&list=PL3ZslI15yo2pfkf7EGNR14xTwe-wZ2bNX" },
       "construa": "Escolha uma base pública da sua cidade e deixe a tabela pronta para análise.",
       "pronto": ["Tratei valores vazios e sei explicar a minha escolha", "Respondi três perguntas usando a tabela"]
     },
@@ -84,6 +91,7 @@
       "estude": [
         { "titulo": "Data Visualization", "fonte": "Kaggle Learn, em inglês", "link": "https://www.kaggle.com/learn/data-visualization" }
       ],
+      "assista": { "titulo": "Visualização de dados com Matplotlib e Seaborn", "canal": "Prof. Orlando Santos", "link": "https://www.youtube.com/watch?v=hQGXZYicnc8&list=PLfrA8M5OrNaJooQjE-z6FB8RsrUZvH9I5" },
       "construa": "Três gráficos sobre a sua base, cada um com a conclusão escrita no título.",
       "pronto": ["Outra pessoa entendeu o gráfico sem eu explicar", "Os eixos têm nome e unidade"]
     },
@@ -103,6 +111,7 @@
         { "titulo": "Redes de Computadores", "fonte": "Curso em Vídeo, 20 horas", "link": "https://www.cursoemvideo.com/curso/redes-de-computadores/" },
         { "titulo": "Uma visão geral do HTTP", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Guides/Overview" }
       ],
+      "assista": { "titulo": "Redes de Computadores", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=QkMbqL8QD9w&list=PLHz_AreHm4dkd4lr9G0Up-W-YaHYdTDuP" },
       "construa": "Um desenho da rede da sua casa, com o roteador, os aparelhos e o caminho até um site. Se for publicar, troque nomes e endereços por exemplos.",
       "pronto": ["Explico o que acontece entre digitar um endereço e a página abrir", "Sei dizer para que servem IP, porta e DNS"]
     },
@@ -113,6 +122,7 @@
         { "titulo": "Linux", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/linux/" },
         { "titulo": "Bandit", "fonte": "OverTheWire, jogo em inglês", "link": "https://overthewire.org/wargames/bandit/" }
       ],
+      "assista": { "titulo": "Linux, primeiros passos", "canal": "Curso em Vídeo", "link": "https://www.youtube.com/watch?v=R_8l3xj3QEg&list=PLHz_AreHm4dlIXleu20uwPWFOSswqLYbV" },
       "construa": "Um script que copia uma pasta importante para outro lugar, com a data no nome da cópia.",
       "pronto": ["Crio, movo e procuro arquivos usando só o terminal", "Sei ler e mudar as permissões de um arquivo"]
     },
@@ -124,6 +134,7 @@
         { "titulo": "Web Security Academy", "fonte": "PortSwigger, em inglês", "link": "https://portswigger.net/web-security" },
         { "titulo": "Juice Shop", "fonte": "OWASP, loja vulnerável de propósito para treinar", "link": "https://owasp.org/projects/juice-shop" }
       ],
+      "assista": { "titulo": "Introdução à segurança de software, com o OWASP Top 10", "canal": "pessonizando", "link": "https://www.youtube.com/watch?v=5x-eXStbzlM&list=PLEqTHftpM91PdT4Ea3g9h67X8zTUewjcP" },
       "construa": "Instale o Juice Shop no seu computador, resolva três desafios e escreva um relatório: qual era a falha, o que ela permite e como corrigir.",
       "pronto": ["Explico injeção de SQL e XSS com um exemplo de cada", "Só testei em ambiente meu ou feito para treino"]
     },
@@ -135,6 +146,7 @@
         { "titulo": "Início rápido para proteger seu repositório", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/code-security/getting-started/quickstart-for-securing-your-repository" },
         { "titulo": "Hackers do Bem", "fonte": "Formação gratuita, para continuar", "link": "https://hackersdobem.org.br/" }
       ],
+      "assista": { "titulo": "Introdução ao desenvolvimento seguro de software", "canal": "True Hacking", "link": "https://www.youtube.com/watch?v=Ektk3sL3npI&list=PLqsvpFy2VzeFHKV_8NWYpwVYCDR5iBh5M" },
       "construa": "Revise um projeto seu: ligue os alertas de dependência do GitHub, procure senhas e chaves no histórico e crie um SECURITY.md.",
       "pronto": ["Não há senha nem chave no repositório, e troquei as que já estiveram lá", "O SECURITY.md diz como avisar sobre uma falha"]
     },
@@ -146,6 +158,7 @@
         { "titulo": "AWS Educate", "fonte": "Amazon, gratuito", "link": "https://aws.amazon.com/pt/education/awseducate/" },
         { "titulo": "Calculadora de preços da AWS", "fonte": "Amazon, para praticar", "link": "https://calculator.aws/" }
       ],
+      "assista": { "titulo": "Primeiros passos em cloud", "canal": "UpperStack", "link": "https://www.youtube.com/watch?v=zaj0IX8dQwA&list=PLwlq4XZ8aTmfHJTNreRyqCmXVWhyF5LHo" },
       "construa": "Desenhe onde ficariam o site, o banco de dados e as fotos de um app que você usa. Depois estime o custo por mês na calculadora.",
       "pronto": ["Explico IaaS, PaaS e SaaS com um exemplo de cada", "Sei o que faria a conta subir e como criar um alerta de gasto"]
     },
@@ -155,6 +168,7 @@
       "estude": [
         { "titulo": "Primeiros passos com contêineres", "fonte": "Docker, em inglês", "link": "https://docs.docker.com/learn/paths/get-started-with-docker-containers/" }
       ],
+      "assista": { "titulo": "Descomplicando o Docker", "canal": "LINUXtips", "link": "https://www.youtube.com/watch?v=qZevFPMtQho&list=PLf-O3X2-mxDn1VpyU2q3fuI6YYeIWp5rR" },
       "construa": "Coloque uma página sua em um contêiner, com um Dockerfile escrito por você, e abra no navegador.",
       "pronto": ["Outra pessoa rodou o projeto só com o Docker instalado", "Explico a diferença entre imagem e contêiner"]
     },
@@ -165,6 +179,7 @@
         { "titulo": "Guia rápido do GitHub Actions", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/actions/get-started/quickstart" },
         { "titulo": "Publicando imagens do Docker", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/actions/tutorials/publish-packages/publish-docker-images" }
       ],
+      "assista": { "titulo": "Integração contínua com GitHub Actions", "canal": "Gustavo Machado QA", "link": "https://www.youtube.com/watch?v=dSeh01Xrj7s&list=PLJyZNDvEeAec" },
       "construa": "Um fluxo que monta a sua imagem Docker a cada push, confere se a página responde e publica a imagem no GitHub.",
       "pronto": ["Coloquei um erro de propósito e o fluxo ficou vermelho", "O README mostra o selo com o resultado do último fluxo"]
     },

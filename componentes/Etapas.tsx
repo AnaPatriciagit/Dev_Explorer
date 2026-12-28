@@ -5,6 +5,7 @@ import Link from 'next/link';
 import type { Rota } from '@/lib/esquemas';
 import { chave, concluida } from '@/lib/progresso';
 import { useProgresso } from '@/lib/useProgresso';
+import { Assista } from './Assista';
 
 export function Etapas({ rota, outras }: { rota: Rota; outras: { id: string; nome: string }[] }) {
   const { feito, marcar } = useProgresso();
@@ -55,6 +56,12 @@ export function Etapas({ rota, outras }: { rota: Rota; outras: { id: string; nom
                   <li key={m.link}><a className="text-acao underline underline-offset-4" href={m.link} target="_blank" rel="noreferrer">{m.titulo}</a> ({m.fonte})</li>
                 ))}
               </ul>
+              {e.assista && (
+                <>
+                  <h3 className="mt-5 text-[17px]">Assista</h3>
+                  <Assista {...e.assista} />
+                </>
+              )}
               <h3 className="mt-5 text-[17px]">Construa</h3>
               <p className="mt-1">{e.construa}</p>
               <h3 className="mt-5 text-[17px]">Siga em frente quando</h3>

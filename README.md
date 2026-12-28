@@ -37,7 +37,7 @@ Abra http://localhost:3000. Antes de enviar uma mudança, rode `npm test` e `npm
 
 | Arquivo | O que tem |
 |---|---|
-| `dados/rotas.json` | Rotas de estudo e suas etapas |
+| `dados/rotas.json` | Rotas de estudo e suas etapas. O vídeo (`assista`) é opcional: abra a primeira aula pela playlist, no YouTube, e copie o endereço inteiro para o `link` |
 | `dados/trilhas.json` | Cursos e livros gratuitos |
 | `dados/engenharia.json` | Materiais de engenharia de software |
 | `dados/comunidades.json` | Comunidades. O campo `icone` é o nome de um ícone de [lucide.dev/icons](https://lucide.dev/icons), como `Rocket` |

@@ -37,6 +37,15 @@ test('toda rota usa etapas que existem, com o começo e o fim em comum', () => {
   assert.throws(() => montarRotas(quebrado), /nao-existe/);
 });
 
+test('vídeo da etapa só aceita aula aberta pela playlist no YouTube', () => {
+  const rotas = ler('rotas');
+  const lista = 'list=PLHz_AreHm4dmSj0MHol_aoNYCSGFqvfXV';
+  for (const link of ['https://youtu.be/8mei6uVttho', 'https://www.youtube.com/watch?v=8mei6uVttho', `https://www.youtube.com/playlist?${lista}`, `https://exemplo.com/watch?v=8mei6uVttho&${lista}`]) {
+    rotas.etapas.logica.assista.link = link;
+    assert.throws(() => montarRotas(rotas), /copie o endereço inteiro/, link);
+  }
+});
+
 test('projeto recusa link e usuário inválidos', () => {
   const certo = { autor: 'Pessoa', github: 'dev-exemplo', projeto: 'Lista', link: 'https://exemplo.github.io/lista', rota: 'front-end' };
   assert.ok(projeto.safeParse(certo).success);
