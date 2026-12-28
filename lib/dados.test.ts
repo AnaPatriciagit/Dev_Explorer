@@ -2,13 +2,15 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { z } from 'zod';
-import { comunidade, curso, evento, montarRotas, projeto, vaga } from './esquemas.ts';
+import { comunidade, evento, material, montarRotas, projeto, vaga } from './esquemas.ts';
 import { chave, concluida, lerFeito } from './progresso.ts';
 
 const ler = (nome: string) => JSON.parse(readFileSync(new URL(`../dados/${nome}.json`, import.meta.url), 'utf8'));
 
 for (const [nome, esquema, campo] of [
-  ['trilhas', curso, 'link'],
+  ['trilhas', material, 'link'],
+  ['engenharia', material, 'link'],
+  ['consultorias', material, 'link'],
   ['comunidades', comunidade, 'link'],
   ['vagas', vaga, 'link_vaga'],
   ['eventos', evento, 'link'],

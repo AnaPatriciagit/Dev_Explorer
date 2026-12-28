@@ -1,0 +1,92 @@
+[
+  {
+    "nome": "CI&T",
+    "badgeTexto": "Programa de estágio",
+    "descricao": "Consultoria brasileira de tecnologia. A edição 2027 do estágio é para quem mora na região de Campinas.",
+    "link": "https://ciandt.com/pt-br/carreiras/programa-de-estagio"
+  },
+  {
+    "nome": "Accenture",
+    "badgeTexto": "Programa de estágio",
+    "descricao": "Consultoria global. O estágio Genew é para quem está na faculdade.",
+    "link": "https://www.accenture.com/br-pt/careers/life-at-accenture/internships-students"
+  },
+  {
+    "nome": "KPMG",
+    "badgeTexto": "Estágio e trainee",
+    "descricao": "Auditoria e consultoria. O programa de entrada se chama Starters.",
+    "link": "https://kpmg.com/br/pt/careers.html"
+  },
+  {
+    "nome": "EY",
+    "badgeTexto": "Programa de entrada",
+    "descricao": "Auditoria e consultoria. O programa de entrada se chama FastPass.",
+    "link": "https://www.ey.com/pt_br/ey-fastpass"
+  },
+  {
+    "nome": "Thoughtworks",
+    "badgeTexto": "Início de carreira",
+    "descricao": "Programa de um ano para recém-formados e quem muda de carreira. Começa com quatro semanas presenciais na Índia.",
+    "link": "https://www.thoughtworks.com/pt-br/careers/graduates"
+  },
+  {
+    "nome": "IBM",
+    "badgeTexto": "Início de carreira",
+    "descricao": "Vagas para estudantes, recém-formados e quem quer mudar de carreira.",
+    "link": "https://www.ibm.com/br-pt/careers/career-opportunities"
+  },
+  {
+    "nome": "GFT",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Empresa alemã de tecnologia. Já abriu estágio pelo bootcamp gratuito GFT Start, na DIO.",
+    "link": "https://www.gft.com/br/pt/career"
+  },
+  {
+    "nome": "Stefanini",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Multinacional brasileira de tecnologia, com vagas para recém-formados e para quem tem experiência.",
+    "link": "https://stefanini.com/pt/carreiras/"
+  },
+  {
+    "nome": "Capgemini",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Consultoria global de tecnologia e transformação digital.",
+    "link": "https://www.capgemini.com/br-pt/carreira/"
+  },
+  {
+    "nome": "NTT DATA",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Multinacional japonesa de tecnologia. O link abre as vagas do Brasil.",
+    "link": "https://careers.emeal.nttdata.com/s/jobs?language=pt_BR&pcountry=Brasil"
+  },
+  {
+    "nome": "Zup",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Empresa brasileira de tecnologia. O trabalho remoto é o padrão.",
+    "link": "https://zup.com.br/carreiras/"
+  },
+  {
+    "nome": "BRQ",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Engenharia de software, dados e inteligência artificial para grandes empresas.",
+    "link": "https://www.brq.com/carreiras"
+  },
+  {
+    "nome": "TIVIT",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Nuvem, inteligência artificial, cibersegurança e dados.",
+    "link": "https://tivit.com/pessoas-e-carreiras/"
+  },
+  {
+    "nome": "Avanade",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Consultoria de TI com foco na plataforma Microsoft.",
+    "link": "https://www.avanade.com/pt-br/career"
+  },
+  {
+    "nome": "Deloitte",
+    "badgeTexto": "Vagas gerais",
+    "descricao": "Auditoria e consultoria, com projetos de tecnologia.",
+    "link": "https://www.deloitte.com/br/pt/careers.html"
+  }
+]

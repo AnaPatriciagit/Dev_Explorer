@@ -78,5 +78,117 @@
     "nome": "Fundação Bradesco",
     "descricao": "Cursos online e gratuitos com certificado, excelentes para aprender modelagem de dados, Java e metodologias.",
     "link": "https://www.ev.org.br/"
+  },
+  {
+    "id": 11,
+    "badgeClasse": "logic",
+    "badgeTexto": "Lógica & Base",
+    "nome": "Introdução à Computação com Python (USP)",
+    "descricao": "Curso da USP na Coursera, em português, para quem nunca programou. A inscrição é gratuita.",
+    "link": "https://www.coursera.org/learn/ciencia-computacao-python-conceitos"
+  },
+  {
+    "id": 12,
+    "badgeClasse": "logic",
+    "badgeTexto": "Lógica & Base",
+    "nome": "CS50x (Harvard)",
+    "descricao": "A introdução à computação de Harvard, com onze semanas de aulas e exercícios. Gratuito e em inglês.",
+    "link": "https://cs50.harvard.edu/x/"
+  },
+  {
+    "id": 13,
+    "badgeClasse": "logic",
+    "badgeTexto": "Prática",
+    "nome": "Exercism",
+    "descricao": "Exercícios em mais de 50 linguagens, com mentoria de pessoas voluntárias. 100% gratuito e em inglês.",
+    "link": "https://exercism.org/"
+  },
+  {
+    "id": 14,
+    "badgeClasse": "logic",
+    "badgeTexto": "Prática",
+    "nome": "Neps Academy",
+    "descricao": "Curso completo de introdução à programação e mais de 2.000 exercícios no plano gratuito.",
+    "link": "https://neps.academy/"
+  },
+  {
+    "id": 15,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "Full Stack Open",
+    "descricao": "React, Node.js e testes, pela Universidade de Helsinque. Gratuito com certificado; as partes 0 a 5 estão em português.",
+    "link": "https://fullstackopen.com/ptbr/"
+  },
+  {
+    "id": 16,
+    "badgeClasse": "dev",
+    "badgeTexto": "Desenvolvimento",
+    "nome": "The Odin Project",
+    "descricao": "Currículo completo de desenvolvimento web baseado em projetos, mantido por uma comunidade open source. Em inglês.",
+    "link": "https://www.theodinproject.com/"
+  },
+  {
+    "id": 17,
+    "badgeClasse": "dev",
+    "badgeTexto": "Python",
+    "nome": "Pense em Python",
+    "descricao": "Livro que ensina a pensar como cientista da computação, aberto e traduzido para o português.",
+    "link": "https://penseallen.github.io/PensePython2e/"
+  },
+  {
+    "id": 18,
+    "badgeClasse": "dev",
+    "badgeTexto": "Banco de dados",
+    "nome": "MySQL (Curso em Vídeo)",
+    "descricao": "Do primeiro CREATE TABLE às consultas com SQL, em 40 horas de aula gratuita.",
+    "link": "https://www.cursoemvideo.com/curso/mysql/"
+  },
+  {
+    "id": 19,
+    "badgeClasse": "dev",
+    "badgeTexto": "Java",
+    "nome": "Java Básico (Curso em Vídeo)",
+    "descricao": "Instalação, sintaxe, vetores e métodos para começar em Java do zero, em 40 horas.",
+    "link": "https://www.cursoemvideo.com/curso/java-basico/"
+  },
+  {
+    "id": 20,
+    "badgeClasse": "dev",
+    "badgeTexto": "C#",
+    "nome": "Tour do C# (Microsoft Learn)",
+    "descricao": "A porta de entrada oficial da linguagem, em português, para quem começa e para quem vem de outra.",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/tour-of-csharp/"
+  },
+  {
+    "id": 21,
+    "badgeClasse": "dev",
+    "badgeTexto": "Go",
+    "nome": "Aprenda Go com Testes",
+    "descricao": "Ensina Go e desenvolvimento guiado por testes ao mesmo tempo, em português.",
+    "link": "https://larien.gitbook.io/aprenda-go-com-testes"
+  },
+  {
+    "id": 22,
+    "badgeClasse": "dev",
+    "badgeTexto": "Rust",
+    "nome": "A Linguagem de Programação Rust",
+    "descricao": "O livro oficial do Rust, traduzido pela comunidade brasileira. Alguns capítulos ainda estão em inglês.",
+    "link": "https://rust-br.github.io/rust-book-pt-br/"
+  },
+  {
+    "id": 23,
+    "badgeClasse": "dev",
+    "badgeTexto": "React",
+    "nome": "Documentação do React",
+    "descricao": "O guia oficial em português, com exemplos que você edita na própria página.",
+    "link": "https://pt-br.react.dev/learn"
+  },
+  {
+    "id": 24,
+    "badgeClasse": "dev",
+    "badgeTexto": "TypeScript",
+    "nome": "Documentação do TypeScript",
+    "descricao": "O ponto de partida oficial para quem já sabe JavaScript.",
+    "link": "https://www.typescriptlang.org/pt/docs/"
   }
 ]

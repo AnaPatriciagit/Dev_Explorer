@@ -37,9 +37,11 @@ Abra http://localhost:3000. Antes de enviar uma mudança, rode `npm test` e `npm
 | Arquivo | O que tem |
 |---|---|
 | `dados/rotas.json` | Rotas de estudo e suas etapas |
-| `dados/trilhas.json` | Cursos gratuitos |
+| `dados/trilhas.json` | Cursos e livros gratuitos |
+| `dados/engenharia.json` | Materiais de engenharia de software |
 | `dados/comunidades.json` | Comunidades |
 | `dados/vagas.json` | Onde encontrar vagas |
+| `dados/consultorias.json` | Consultorias e seus programas de entrada |
 | `dados/eventos.json` | Eventos |
 | `dados/projetos.json` | Projetos do mural |
 
