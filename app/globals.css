@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-overpass), system-ui, sans-serif;
+}
+
+@theme static {
+  --color-fundo: light-dark(#ffffff, #120e28);
+  --color-tinta: light-dark(#1b1638, #eeebff);
+  --color-apoio: light-dark(#57517a, #b3acd6);
+  --color-campo: light-dark(#4535bd, #291e7c);
+  --color-curva: light-dark(#6555dd, #4334ae);
+  --color-suave: light-dark(#f0eefc, #1e1842);
+  --color-acao: light-dark(#4535bd, #b9b0ff);
+  --color-linha: light-dark(#d9d4f3, #372e6b);
+  --color-rota-1: #3be8e0;
+  --color-rota-2: #ffe066;
+  --color-rota-3: #ffa6d2;
+  --color-rota-4: #d6d0ff;
+
+  --animate-surgir: surgir 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  --animate-tracar: tracar 1.4s ease-out backwards;
+
+  @keyframes surgir {
+    from { opacity: 0; transform: translateY(12px); }
+  }
+  @keyframes tracar {
+    from { stroke-dashoffset: 1; }
+  }
+}
+
+@utility botao {
+  @apply inline-flex min-h-12 cursor-pointer items-center rounded-md bg-campo px-6 py-1 font-semibold text-white transition duration-200 hover:-translate-y-0.5 active:scale-97;
+}
+
+@utility faixa {
+  @apply mx-auto w-full max-w-310 px-[max(5vw,1rem)];
+}
+
+@layer base {
+  html { color-scheme: light dark; scroll-padding-top: 1.5rem; }
+  h1, h2, h3 { font-weight: 800; line-height: 1.08; text-wrap: balance; }
+  h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
+  h2 { font-size: clamp(1.625rem, 3.4vw, 2.25rem); }
+  h3 { font-size: 1.375rem; }
+  p { max-width: 62ch; }
+  :focus-visible { outline: 3px solid var(--color-acao); outline-offset: 3px; }
+  .bg-campo :focus-visible { outline-color: var(--color-rota-1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
