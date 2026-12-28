@@ -1,0 +1,136 @@
+{
+  "etapas": {
+    "logica": {
+      "nome": "Lógica",
+      "porque": "Programar é dividir um problema em passos pequenos. Aprender isso antes da linguagem deixa todo o resto mais fácil.",
+      "estude": [
+        { "titulo": "Algoritmos e Lógica de Programação", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/curso-de-algoritmo/" }
+      ],
+      "construa": "Um jogo de adivinhação: o programa sorteia um número e responde se o palpite foi alto ou baixo.",
+      "pronto": ["Escrevo uma repetição com condição sem copiar de ninguém", "Explico em voz alta o que cada linha faz"]
+    },
+    "git": {
+      "nome": "Git e GitHub",
+      "porque": "É onde seu código fica guardado e onde outras pessoas vão ver o que você sabe fazer.",
+      "estude": [
+        { "titulo": "Git e GitHub", "fonte": "Curso em Vídeo, 20 horas", "link": "https://www.cursoemvideo.com/curso/curso-de-git-e-github/" },
+        { "titulo": "Olá, Mundo", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/get-started/start-your-journey/hello-world" }
+      ],
+      "construa": "Um repositório \"caderno de estudos\", com um README que conta o que você está aprendendo.",
+      "pronto": ["Fiz commit, criei uma branch e juntei com a principal", "Meu README explica o projeto para quem nunca viu"]
+    },
+    "html": {
+      "nome": "HTML",
+      "porque": "A estrutura da página: o que é título, o que é lista, o que é botão.",
+      "estude": [
+        { "titulo": "HTML5 e CSS3, módulo 1", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/html5-css3-modulo1/" },
+        { "titulo": "Introdução ao HTML", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content" }
+      ],
+      "construa": "A página de uma receita da sua família, com foto, ingredientes e modo de preparo.",
+      "pronto": ["Consigo navegar pela página usando só a tecla Tab", "Toda imagem tem um texto alternativo que descreve a foto"]
+    },
+    "css": {
+      "nome": "CSS",
+      "porque": "A aparência: cor, espaço, letra e como tudo se ajeita na tela do celular.",
+      "estude": [
+        { "titulo": "Primeiros passos com CSS", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Styling_basics" },
+        { "titulo": "Design responsivo para a web", "fonte": "freeCodeCamp", "link": "https://www.freecodecamp.org/portuguese/learn/2022/responsive-web-design/" }
+      ],
+      "construa": "A mesma receita, agora bonita no celular e no computador.",
+      "pronto": ["A página funciona em 360 px de largura sem rolar para o lado", "Resolvi os conflitos de estilo sem usar !important"]
+    },
+    "javascript": {
+      "nome": "JavaScript",
+      "porque": "O comportamento: responder ao clique, guardar dados e buscar informação.",
+      "estude": [
+        { "titulo": "JavaScript", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/javascript/" },
+        { "titulo": "Primeiros passos com JavaScript", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting" }
+      ],
+      "construa": "Uma lista de compras que continua lá depois que você fecha o navegador.",
+      "pronto": ["Leio um arquivo JSON com fetch e mostro os itens na tela", "Quando a busca falha, a pessoa vê um aviso, não uma tela vazia"]
+    },
+    "publicar-site": {
+      "nome": "Publicar",
+      "porque": "Projeto no ar vale mais que projeto na gaveta. É esse link que vai no seu currículo.",
+      "estude": [
+        { "titulo": "Início rápido do GitHub Pages", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/pages/quickstart" }
+      ],
+      "construa": "Coloque a lista de compras no ar e escreva um README com o link e uma captura de tela.",
+      "pronto": ["O link abriu no celular de outra pessoa", "O README diz o que o projeto faz e como rodar"]
+    },
+    "python": {
+      "nome": "Python",
+      "porque": "Uma linguagem muito usada em dados, com sintaxe simples de ler.",
+      "estude": [
+        { "titulo": "Python 3, mundo 1", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/python-3-mundo-1/" },
+        { "titulo": "O tutorial do Python", "fonte": "Documentação oficial", "link": "https://docs.python.org/pt-br/3/tutorial/" }
+      ],
+      "construa": "Um programa que lê suas despesas do mês e mostra em que você mais gastou.",
+      "pronto": ["Uso lista, dicionário e função no mesmo programa", "Leio um arquivo CSV sem copiar o código"]
+    },
+    "tabelas": {
+      "nome": "Tabelas",
+      "porque": "Dado de verdade vem bagunçado. Limpar é boa parte do trabalho.",
+      "estude": [
+        { "titulo": "Pandas", "fonte": "Kaggle Learn, em inglês", "link": "https://www.kaggle.com/learn/pandas" },
+        { "titulo": "Dados Abertos de Fortaleza", "fonte": "Prefeitura, para praticar", "link": "https://dados.fortaleza.ce.gov.br/" }
+      ],
+      "construa": "Escolha uma base pública da sua cidade e deixe a tabela pronta para análise.",
+      "pronto": ["Tratei valores vazios e sei explicar a minha escolha", "Respondi três perguntas usando a tabela"]
+    },
+    "graficos": {
+      "nome": "Gráficos",
+      "porque": "Um bom gráfico responde a uma pergunta de alguém que não viu os dados.",
+      "estude": [
+        { "titulo": "Data Visualization", "fonte": "Kaggle Learn, em inglês", "link": "https://www.kaggle.com/learn/data-visualization" }
+      ],
+      "construa": "Três gráficos sobre a sua base, cada um com a conclusão escrita no título.",
+      "pronto": ["Outra pessoa entendeu o gráfico sem eu explicar", "Os eixos têm nome e unidade"]
+    },
+    "publicar-analise": {
+      "nome": "Publicar",
+      "porque": "Uma análise publicada mostra como você pensa, não só o resultado.",
+      "estude": [
+        { "titulo": "Início rápido do GitHub Pages", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/pages/quickstart" }
+      ],
+      "construa": "Um repositório com o notebook, os dados e um README que conta a história em cinco linhas.",
+      "pronto": ["Outra pessoa conseguiu rodar o notebook", "O README diz de onde vieram os dados"]
+    },
+    "contribuir": {
+      "nome": "Primeira contribuição",
+      "porque": "Aqui você trabalha como numa equipe: abre um pull request, recebe revisão e ajusta.",
+      "estude": [
+        { "titulo": "First Contributions em português", "fonte": "Tutorial no GitHub", "link": "https://github.com/firstcontributions/first-contributions/blob/main/docs/translations/README.pt_br.md" },
+        { "titulo": "Como contribuir para o open source", "fonte": "Open Source Guides", "link": "https://opensource.guide/pt/how-to-contribute/" }
+      ],
+      "construa": "Mande seu projeto para o mural do Dev.Explorer. É um pull request de verdade, num projeto de verdade.",
+      "pronto": ["Abri o pull request", "Respondi à revisão e ele foi aceito"]
+    }
+  },
+  "rotas": [
+    {
+      "id": "front-end",
+      "nome": "Front-end",
+      "texto": "Sites e telas de aplicativos: tudo o que a pessoa vê e toca.",
+      "etapas": ["logica", "git", "html", "css", "javascript", "publicar-site", "contribuir"]
+    },
+    {
+      "id": "dados",
+      "nome": "Dados",
+      "texto": "Transformar tabelas em respostas que alguém consegue usar.",
+      "etapas": ["logica", "git", "python", "tabelas", "graficos", "publicar-analise", "contribuir"]
+    },
+    {
+      "id": "seguranca",
+      "nome": "Segurança",
+      "texto": "Os cursos já estão no site. Falta ordenar as etapas e criar os projetos.",
+      "etapas": []
+    },
+    {
+      "id": "nuvem",
+      "nome": "Nuvem",
+      "texto": "Os cursos já estão no site. Falta ordenar as etapas e criar os projetos.",
+      "etapas": []
+    }
+  ]
+}
