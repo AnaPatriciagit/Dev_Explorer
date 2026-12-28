@@ -2,6 +2,7 @@
 
 import { motion } from 'motion/react';
 import Link from 'next/link';
+import { useState } from 'react';
 import type { Rota } from '@/lib/esquemas';
 import { chave, concluida } from '@/lib/progresso';
 import { useProgresso } from '@/lib/useProgresso';
@@ -9,6 +10,7 @@ import { Assista } from './Assista';
 
 export function Etapas({ rota, outras }: { rota: Rota; outras: { id: string; nome: string }[] }) {
   const { feito, marcar } = useProgresso();
+  const [aberta, setAberta] = useState('');
   const total = rota.etapas.length;
   const prontas = rota.etapas.filter((e) => concluida(e, feito)).length;
   const falta = rota.etapas.find((e) => !concluida(e, feito));
@@ -59,7 +61,7 @@ export function Etapas({ rota, outras }: { rota: Rota; outras: { id: string; nom
               {e.assista && (
                 <>
                   <h3 className="mt-5 text-[17px]">Assista</h3>
-                  <Assista {...e.assista} />
+                  <Assista {...e.assista} aberto={aberta === e.id} abrir={() => setAberta(e.id)} />
                 </>
               )}
               <h3 className="mt-5 text-[17px]">Construa</h3>
