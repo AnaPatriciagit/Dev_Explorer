@@ -4,7 +4,7 @@ const texto = z.string().trim().min(1);
 const link = z.url({ protocol: /^https$/, error: 'O link precisa começar com https://' });
 
 export const material = z.object({ nome: texto, badgeTexto: texto, descricao: texto, link });
-export const comunidade = z.object({ nome: texto, plataforma: texto, emoji: texto, descricao: texto, link });
+export const comunidade = z.object({ nome: texto, plataforma: texto, icone: texto, descricao: texto, link });
 export const vaga = z.object({ cargo: texto, empresa: texto, modelo: texto, tecnologias: z.array(texto), link_vaga: link });
 export const evento = z.object({ nome: texto, badgeTexto: texto, local: texto, descricao: texto, imagem: link, link });
 

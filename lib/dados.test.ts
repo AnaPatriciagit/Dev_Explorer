@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { icons } from 'lucide-react';
 import { z } from 'zod';
 import { comunidade, evento, material, montarRotas, projeto, vaga } from './esquemas.ts';
 import { chave, concluida, lerFeito } from './progresso.ts';
@@ -22,6 +23,11 @@ for (const [nome, esquema, campo] of [
     assert.deepEqual(links.filter((l, i) => links.indexOf(l) !== i), []);
   });
 }
+
+test('todo ícone de comunidade existe na Lucide', () => {
+  for (const { nome, icone } of ler('comunidades'))
+    assert.ok(Object.hasOwn(icons, icone), `${nome}: o ícone "${icone}" não existe. Escolha um em https://lucide.dev/icons`);
+});
 
 test('toda rota usa etapas que existem, com o começo e o fim em comum', () => {
   for (const { etapas } of montarRotas(ler('rotas')))

@@ -2,7 +2,9 @@
   "name": "dev-explorer",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.18" },
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,6 +12,7 @@
     "tipos": "tsc --noEmit"
   },
   "dependencies": {
+    "lucide-react": "^1.96.0",
     "motion": "^15.0.3",
     "next": "^16.5.3",
     "react": "^19.3.1",

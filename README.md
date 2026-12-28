@@ -11,6 +11,7 @@
  - TypeScript
  - Tailwind CSS
  - Motion (animações)
+ - Lucide (ícones)
  - Zod (validação dos dados)
 
 ## 📌 Funcionalidades
@@ -39,7 +40,7 @@ Abra http://localhost:3000. Antes de enviar uma mudança, rode `npm test` e `npm
 | `dados/rotas.json` | Rotas de estudo e suas etapas |
 | `dados/trilhas.json` | Cursos e livros gratuitos |
 | `dados/engenharia.json` | Materiais de engenharia de software |
-| `dados/comunidades.json` | Comunidades |
+| `dados/comunidades.json` | Comunidades. O campo `icone` é o nome de um ícone de [lucide.dev/icons](https://lucide.dev/icons), como `Rocket` |
 | `dados/vagas.json` | Onde encontrar vagas |
 | `dados/consultorias.json` | Consultorias e seus programas de entrada |
 | `dados/eventos.json` | Eventos |
