@@ -17,7 +17,7 @@ export function Topo() {
   return (
     <header className="faixa flex flex-wrap items-center justify-between gap-x-7 py-2.5">
       <Link href="/" className="text-2xl font-extrabold">Dev.Explorer</Link>
-      <nav aria-label="Principal" className="flex gap-x-3 text-[15px] font-semibold sm:gap-x-5 sm:text-[17px]">
+      <nav aria-label="Principal" className="flex flex-wrap gap-x-3 text-[15px] font-semibold sm:gap-x-5 sm:text-[17px]">
         {paginas.map(([href, nome]) => {
           const atual = caminho.startsWith(href);
           return (
