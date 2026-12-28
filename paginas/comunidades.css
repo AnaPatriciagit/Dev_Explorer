@@ -75,7 +75,7 @@ body {
 }
 
 
-.comunidade-card {
+.card {
     background: #fff;
     border: 1px solid #e1e4e8;
     border-radius: 12px;
@@ -85,6 +85,58 @@ body {
     justify-content: space-between;
     transition: all 0.3s ease;
     box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    border-color: #6c5ce7;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    color: #2d3436;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #636e72;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.card-badge {
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #2d3436;
+}
+
+.card-badge.dev { background: #ffeaa7; }
+.card-badge.cyber { background: #fab1a0; }
+.card-badge.ia { background: #eccc68; }
+.card-badge.cloud { background: #dfe6e9; }
+.card-badge.logic { background: #ff7675; }
+
+.btn {
+    text-align: center;
+    background: #6c5ce7;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #5b4bc4;
 }
 
 .footer {
@@ -201,7 +253,7 @@ body {
     .conteudo-principal {
         margin-left: 0 !important;
         width: 100% !important;
-        padding-top: 65px !important; /
+        padding-top: 65px !important;
     }
 
     .container {
