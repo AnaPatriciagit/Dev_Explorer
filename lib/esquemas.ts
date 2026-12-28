@@ -26,7 +26,7 @@ const etapa = z.object({
 
 const arquivoDeRotas = z.object({
   etapas: z.record(z.string(), etapa),
-  rotas: z.array(z.object({ id: texto, nome: texto, texto, etapas: z.array(texto) })),
+  rotas: z.array(z.object({ id: texto, nome: texto, texto, etapas: z.array(texto).min(4) })),
 });
 
 export function montarRotas(bruto: unknown) {

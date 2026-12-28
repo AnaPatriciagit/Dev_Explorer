@@ -7,7 +7,7 @@ import { REPO, rotas } from '@/lib/dados';
 const ajudas = [
   ['Mostre seu projeto', 'Terminou uma etapa? Coloque o que você fez no mural, com o link e o seu GitHub.', '/mural', 'Preencher o cadastro'],
   ['Indique um link', 'Conhece um curso, uma comunidade ou um evento bom? É só acrescentar um item no arquivo JSON.', REPO, 'Abrir o repositório'],
-  ['Escreva uma rota', 'Trabalha com segurança ou nuvem? Conte por onde começar e que projeto fazer em cada etapa.', `${REPO}/issues`, 'Propor uma rota'],
+  ['Escreva uma rota', 'Falta a sua área, como mobile ou jogos? Conte por onde começar e que projeto fazer em cada etapa.', `${REPO}/issues`, 'Propor uma rota'],
 ];
 
 export default function Inicio() {

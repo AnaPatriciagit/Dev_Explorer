@@ -96,6 +96,78 @@
       "construa": "Um repositório com o notebook, os dados e um README que conta a história em cinco linhas.",
       "pronto": ["Outra pessoa conseguiu rodar o notebook", "O README diz de onde vieram os dados"]
     },
+    "redes": {
+      "nome": "Redes",
+      "porque": "Para proteger um sistema, você precisa saber como os computadores conversam entre si.",
+      "estude": [
+        { "titulo": "Redes de Computadores", "fonte": "Curso em Vídeo, 20 horas", "link": "https://www.cursoemvideo.com/curso/redes-de-computadores/" },
+        { "titulo": "Uma visão geral do HTTP", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Guides/Overview" }
+      ],
+      "construa": "Um desenho da rede da sua casa, com o roteador, os aparelhos e o caminho até um site. Se for publicar, troque nomes e endereços por exemplos.",
+      "pronto": ["Explico o que acontece entre digitar um endereço e a página abrir", "Sei dizer para que servem IP, porta e DNS"]
+    },
+    "linux": {
+      "nome": "Linux",
+      "porque": "É o sistema da maioria dos servidores. Aqui você troca o clique pelo terminal.",
+      "estude": [
+        { "titulo": "Linux", "fonte": "Curso em Vídeo, 40 horas", "link": "https://www.cursoemvideo.com/curso/linux/" },
+        { "titulo": "Bandit", "fonte": "OverTheWire, jogo em inglês", "link": "https://overthewire.org/wargames/bandit/" }
+      ],
+      "construa": "Um script que copia uma pasta importante para outro lugar, com a data no nome da cópia.",
+      "pronto": ["Crio, movo e procuro arquivos usando só o terminal", "Sei ler e mudar as permissões de um arquivo"]
+    },
+    "falhas-web": {
+      "nome": "Falhas na web",
+      "porque": "Para proteger um site, você precisa ver como ele quebra. Treine só em ambientes feitos para isso: testar o site dos outros sem autorização pode ser crime.",
+      "estude": [
+        { "titulo": "OWASP Top 10", "fonte": "OWASP, em inglês", "link": "https://owasp.org/projects/top-ten" },
+        { "titulo": "Web Security Academy", "fonte": "PortSwigger, em inglês", "link": "https://portswigger.net/web-security" },
+        { "titulo": "Juice Shop", "fonte": "OWASP, loja vulnerável de propósito para treinar", "link": "https://owasp.org/projects/juice-shop" }
+      ],
+      "construa": "Instale o Juice Shop no seu computador, resolva três desafios e escreva um relatório: qual era a falha, o que ela permite e como corrigir.",
+      "pronto": ["Explico injeção de SQL e XSS com um exemplo de cada", "Só testei em ambiente meu ou feito para treino"]
+    },
+    "defesa": {
+      "nome": "Defesa",
+      "porque": "Achar a falha é metade do trabalho. A outra metade é corrigir e evitar que ela volte.",
+      "estude": [
+        { "titulo": "Segurança em aplicação web", "fonte": "MDN", "link": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security" },
+        { "titulo": "Início rápido para proteger seu repositório", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/code-security/getting-started/quickstart-for-securing-your-repository" },
+        { "titulo": "Hackers do Bem", "fonte": "Formação gratuita, para continuar", "link": "https://hackersdobem.org.br/" }
+      ],
+      "construa": "Revise um projeto seu: ligue os alertas de dependência do GitHub, procure senhas e chaves no histórico e crie um SECURITY.md.",
+      "pronto": ["Não há senha nem chave no repositório, e troquei as que já estiveram lá", "O SECURITY.md diz como avisar sobre uma falha"]
+    },
+    "conceitos-nuvem": {
+      "nome": "Conceitos",
+      "porque": "Nuvem é alugar computador, banco de dados e espaço pela internet e pagar pelo uso. Entender o modelo evita susto na conta.",
+      "estude": [
+        { "titulo": "Conceitos de nuvem", "fonte": "Microsoft Learn", "link": "https://learn.microsoft.com/pt-br/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/" },
+        { "titulo": "AWS Educate", "fonte": "Amazon, gratuito", "link": "https://aws.amazon.com/pt/education/awseducate/" },
+        { "titulo": "Calculadora de preços da AWS", "fonte": "Amazon, para praticar", "link": "https://calculator.aws/" }
+      ],
+      "construa": "Desenhe onde ficariam o site, o banco de dados e as fotos de um app que você usa. Depois estime o custo por mês na calculadora.",
+      "pronto": ["Explico IaaS, PaaS e SaaS com um exemplo de cada", "Sei o que faria a conta subir e como criar um alerta de gasto"]
+    },
+    "conteineres": {
+      "nome": "Contêineres",
+      "porque": "O programa roda igual no seu computador e no servidor, porque leva junto tudo de que precisa.",
+      "estude": [
+        { "titulo": "Primeiros passos com contêineres", "fonte": "Docker, em inglês", "link": "https://docs.docker.com/learn/paths/get-started-with-docker-containers/" }
+      ],
+      "construa": "Coloque uma página sua em um contêiner, com um Dockerfile escrito por você, e abra no navegador.",
+      "pronto": ["Outra pessoa rodou o projeto só com o Docker instalado", "Explico a diferença entre imagem e contêiner"]
+    },
+    "automacao": {
+      "nome": "Automação",
+      "porque": "Publicar na mão cansa e dá errado. Uma máquina testa e publica do mesmo jeito toda vez.",
+      "estude": [
+        { "titulo": "Guia rápido do GitHub Actions", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/actions/get-started/quickstart" },
+        { "titulo": "Publicando imagens do Docker", "fonte": "Documentação do GitHub", "link": "https://docs.github.com/pt/actions/tutorials/publish-packages/publish-docker-images" }
+      ],
+      "construa": "Um fluxo que monta a sua imagem Docker a cada push, confere se a página responde e publica a imagem no GitHub.",
+      "pronto": ["Coloquei um erro de propósito e o fluxo ficou vermelho", "O README mostra o selo com o resultado do último fluxo"]
+    },
     "contribuir": {
       "nome": "Primeira contribuição",
       "porque": "Aqui você trabalha como numa equipe: abre um pull request, recebe revisão e ajusta.",
@@ -123,14 +195,14 @@
     {
       "id": "seguranca",
       "nome": "Segurança",
-      "texto": "Os cursos já estão no site. Falta ordenar as etapas e criar os projetos.",
-      "etapas": []
+      "texto": "Achar falhas antes de quem tem má intenção, e saber corrigir.",
+      "etapas": ["logica", "git", "redes", "linux", "falhas-web", "defesa", "contribuir"]
     },
     {
       "id": "nuvem",
       "nome": "Nuvem",
-      "texto": "Os cursos já estão no site. Falta ordenar as etapas e criar os projetos.",
-      "etapas": []
+      "texto": "Manter sistemas no ar: servidores, contêineres e publicação automática.",
+      "etapas": ["logica", "git", "linux", "conceitos-nuvem", "conteineres", "automacao", "contribuir"]
     }
   ]
 }

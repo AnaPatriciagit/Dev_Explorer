@@ -23,9 +23,12 @@ export function Etapas({ rota, outras }: { rota: Rota; outras: { id: string; nom
         <p className="mt-3">{prontas} de {total} etapas concluídas</p>
         {falta ? <a className="botao mt-5" href={`#${falta.id}`}>Ir para {falta.nome}</a> : <Link className="botao mt-5" href="/mural">Mandar projeto para o mural</Link>}
         <p className="mt-4 text-[15px] text-apoio">Seu progresso fica só neste navegador.</p>
-        {outras.map((o) => (
-          <Link key={o.id} href={`/trilhas/${o.id}`} className="mt-2 inline-flex min-h-11 items-center text-acao underline underline-offset-4">Trocar para {o.nome}</Link>
-        ))}
+        <nav aria-label="Outras rotas" className="mt-2 flex flex-wrap items-center gap-x-4">
+          Outras rotas:
+          {outras.map((o) => (
+            <Link key={o.id} href={`/trilhas/${o.id}`} className="flex min-h-11 items-center text-acao underline underline-offset-4">{o.nome}</Link>
+          ))}
+        </nav>
       </div>
 
       <ol>

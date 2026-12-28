@@ -19,4 +19,3 @@ export const vagas = z.array(vaga).parse(vagasJson);
 export const eventos = z.array(evento).parse(eventosJson);
 export const projetos = z.array(projeto).parse(projetosJson);
 export const rotas = montarRotas(rotasJson);
-export const rotasProntas = rotas.filter((r) => r.etapas.length);

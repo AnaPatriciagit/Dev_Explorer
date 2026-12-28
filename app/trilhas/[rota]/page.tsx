@@ -1,16 +1,16 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Etapas } from '@/componentes/Etapas';
-import { rotasProntas } from '@/lib/dados';
+import { rotas } from '@/lib/dados';
 
 type Props = { params: Promise<{ rota: string }> };
 
 export const dynamicParams = false;
-export const generateStaticParams = () => rotasProntas.map((r) => ({ rota: r.id }));
+export const generateStaticParams = () => rotas.map((r) => ({ rota: r.id }));
 
 const achar = async ({ params }: Props) => {
   const { rota } = await params;
-  return rotasProntas.find((r) => r.id === rota) ?? notFound();
+  return rotas.find((r) => r.id === rota) ?? notFound();
 };
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
@@ -20,5 +20,5 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function PaginaDaRota(props: Props) {
   const rota = await achar(props);
-  return <Etapas rota={rota} outras={rotasProntas.filter((r) => r !== rota).map(({ id, nome }) => ({ id, nome }))} />;
+  return <Etapas rota={rota} outras={rotas.filter((r) => r !== rota).map(({ id, nome }) => ({ id, nome }))} />;
 }

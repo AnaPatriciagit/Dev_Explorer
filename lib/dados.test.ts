@@ -23,8 +23,9 @@ for (const [nome, esquema, campo] of [
   });
 }
 
-test('toda etapa usada nas rotas existe', () => {
-  assert.ok(montarRotas(ler('rotas')).length);
+test('toda rota usa etapas que existem, com o começo e o fim em comum', () => {
+  for (const { etapas } of montarRotas(ler('rotas')))
+    assert.deepEqual([etapas[0].id, etapas[1].id, etapas.at(-1)?.id], ['logica', 'git', 'contribuir']);
   const quebrado = ler('rotas');
   quebrado.rotas[0].etapas.push('nao-existe');
   assert.throws(() => montarRotas(quebrado), /nao-existe/);
